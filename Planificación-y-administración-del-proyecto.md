@@ -1,1 +1,16 @@
-## [Lista de features e historias de usuario identificados de la especificación](https://dani08.atlassian.net/browse/COOK-65?filter=-4&jql=project%20%3D%20COOK%20AND%20issuetype%20%3D%20Story%20order%20by%20created%20DESC)  
+## [Lista de features e historias de usuario identificados de la especificación](https://dani08.atlassian.net/issues/?filter=-4&jql=project%20%3D%20RAIL%20AND%20issuetype%20%3D%20Story%20order%20by%20created%20DESC)  
+![Issues](https://user-images.githubusercontent.com/48813191/89961553-3de85080-dbff-11ea-9e48-a206bff762e9.png)  
+  
+## [Distribución de historias de usuario por criticalidad](https://app.lucidchart.com/invitations/accept/7d1fe2a1-6b25-4b27-b637-0ff3a9f7b3fhttps://app.lucidchart.com/invitations/accept/0b7ec9e8-3fe7-4ae5-bfe5-c9d50b9f3e7c6)  
+![Diagrama frecuencia y criticalidad Railspot](https://user-images.githubusercontent.com/48813191/89961815-1f368980-dc00-11ea-9a30-64cae09e1444.png)
+  
+## Plan de iteraciones  
+En esta sección se encuentran imágenes ilustrativas de los sprints realizados, con sus fechas de inicio y fin.  
+  
+![sprint1](https://user-images.githubusercontent.com/48813191/89961924-7ccad600-dc00-11ea-8b32-4d094c8d7547.png)  
+![sprint1-2](https://user-images.githubusercontent.com/48813191/89961965-95d38700-dc00-11ea-8a2d-f7d71c610211.png)  
+![sprint2](https://user-images.githubusercontent.com/48813191/89962065-df23d680-dc00-11ea-8adc-0f128e0691d9.png)  
+![sprint2-1](https://user-images.githubusercontent.com/48813191/89962104-f95db480-dc00-11ea-9dd3-587515657e6a.png)  
+  
+## Descomposición de cada user story en tareas  
+A continuación se enseñan imágenes de todas las issues en Jira con su respectivos sub-tasks. 
