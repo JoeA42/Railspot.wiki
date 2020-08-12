@@ -1,10 +1,10 @@
 ## [Lista de features e historias de usuario identificados de la especificación](https://dani08.atlassian.net/issues/?filter=-4&jql=project%20%3D%20RAIL%20AND%20issuetype%20%3D%20Story%20order%20by%20created%20DESC)  
 ![Issues](https://user-images.githubusercontent.com/48813191/89961553-3de85080-dbff-11ea-9e48-a206bff762e9.png)  
   
-## [Distribución de historias de usuario por criticalidad](https://app.lucidchart.com/invitations/accept/7d1fe2a1-6b25-4b27-b637-0ff3a9f7b3fhttps://app.lucidchart.com/invitations/accept/0b7ec9e8-3fe7-4ae5-bfe5-c9d50b9f3e7c6)  
+## [Distribución de historias de usuario por criticalidad](https://app.lucidchart.com/invitations/accept/0b7ec9e8-3fe7-4ae5-bfe5-c9d50b9f3e7c)  
 ![Diagrama frecuencia y criticalidad Railspot](https://user-images.githubusercontent.com/48813191/89961815-1f368980-dc00-11ea-9a30-64cae09e1444.png)
   
-## Plan de iteraciones  
+## [Plan de iteraciones](https://dani08.atlassian.net/secure/RapidBoard.jspa?rapidView=5&projectKey=RAIL&view=reporting&chart=sprintRetrospective&sprint=15)  
 En esta sección se encuentran imágenes ilustrativas de los sprints realizados, con sus fechas de inicio y fin.  
   
 ![sprint1](https://user-images.githubusercontent.com/48813191/89961924-7ccad600-dc00-11ea-8b32-4d094c8d7547.png)  
@@ -13,4 +13,12 @@ En esta sección se encuentran imágenes ilustrativas de los sprints realizados,
 ![sprint2-1](https://user-images.githubusercontent.com/48813191/89962104-f95db480-dc00-11ea-9dd3-587515657e6a.png)  
   
 ## Descomposición de cada user story en tareas  
-A continuación se enseñan imágenes de todas las issues en Jira con su respectivos sub-tasks. 
+A continuación se enseñan imágenes de todas las issues en Jira con su respectivos sub-tasks.  
+![subtask1](https://user-images.githubusercontent.com/48813191/89962359-b3edb700-dc01-11ea-9d95-133cff628fce.png)  
+![subtask2](https://user-images.githubusercontent.com/48813191/89962397-ce279500-dc01-11ea-9bfe-2c2cb5cae378.png)  
+![subtask3](https://user-images.githubusercontent.com/48813191/89962432-e0093800-dc01-11ea-8c08-c06d51170e4e.png)  
+![subtask4](https://user-images.githubusercontent.com/48813191/89962465-fd3e0680-dc01-11ea-8cc7-838d3944a412.png)  
+![subtask5](https://user-images.githubusercontent.com/48813191/89962491-1050d680-dc02-11ea-8957-e12477b470a0.png)  
+![subtask6](https://user-images.githubusercontent.com/48813191/89962519-252d6a00-dc02-11ea-9d91-0e7680478953.png)
+  
+## Asignación del trabajo a cada miembro del equipo
