@@ -1,0 +1,2 @@
+La compañía Railspot es encargada de realizar servicios tecnológicos relacionados a la industria de ferrocarriles. Esta compañía cuenta con un servicio de trenes que permite ingresar a los usuarios pormedio de su cédula de identidad, validando que la cédula registrada haya realizado la compra del tiquete
+respectivo. Se requiere de una página web mediante Angular, React o JSP.
