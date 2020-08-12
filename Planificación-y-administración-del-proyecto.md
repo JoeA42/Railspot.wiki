@@ -24,14 +24,14 @@ A continuación se enseñan imágenes de todas las issues en Jira con su respect
 ## Asignación del trabajo a cada miembro del equipo  
 Por medio del software de Jira, se asignó manualmente a cada integrante del equipo las issues y subtasks que le correspondían a lo largo del proyecto. A continuación las imágenes que muestran esto:  
   
-# Daniela
+### Daniela
 ![dani](https://user-images.githubusercontent.com/48813191/89962749-e9df6b00-dc02-11ea-8c68-54be5bae75eb.png)  
   
-# Jose  
+### Jose  
 ![jose](https://user-images.githubusercontent.com/48813191/89962796-0b405700-dc03-11ea-97d5-a42b3d47a689.png)  
   
-# Jean Franco  
+### Jean Franco  
 ![jean](https://user-images.githubusercontent.com/48813191/89962837-21e6ae00-dc03-11ea-8607-4b6774c81090.png)  
   
-# Alejandro  
+### Alejandro  
 ![ale](https://user-images.githubusercontent.com/48813191/89962871-3cb92280-dc03-11ea-9093-9bf45dc6cd47.png)
