@@ -1,0 +1,1 @@
+Para este proyecto se abarcó el contenido de las Estructuras de Datos Generales.
